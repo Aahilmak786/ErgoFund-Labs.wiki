@@ -18,7 +18,7 @@ A **fundraising platform** stack: **SvelteKit** UI, **Node/Express** API, **Post
 | [[Architecture]] | Runtime and data model |
 | [[Deployment]] | Docker, Render, Vercel, env vars |
 | [[Hosting-platforms]] | Vercel, Netlify, Render, Railway, Fly, DO, Firebase |
-| [[Netlify-setup]] | **Netlify team** deploy: [aahilmak318 projects](https://app.netlify.com/teams/aahilmak318/projects) |
+| [[Netlify-setup]] | **Netlify team** deploy: [Ergo-Fund-Labs](https://ergofund-labs.netlify.app/) |
 
 ## Quick links (repo)
 
